@@ -12,7 +12,7 @@
 Requisitos: **Node.js 20+** y **Git**.
 
 ```bash
-git clone https://github.com/<tu-usuario>/canchaya.git
+git clone https://github.com/erwn2793/canchaya.git
 cd canchaya
 npm install
 npm run dev
